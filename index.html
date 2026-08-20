@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASTEROIDS</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="crt-overlay"></div>
+
+        <div id="ui-overlay">
+            <div id="score-display">SCORE: <span id="score">0</span></div>
+            <div id="level-display">LEVEL: <span id="level">1</span></div>
+            <div id="highscore-display">HIGH: <span id="highscore">0</span></div>
+        </div>
+
+        <div id="auto-play-label">AUTO-PLAY DEMO</div>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/ship.js"></script>
+    <script src="js/bullet.js"></script>
+    <script src="js/asteroid.js"></script>
+    <script src="js/powerup.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
